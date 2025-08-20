@@ -1,0 +1,52 @@
+[
+  {
+    "id": "oats-banana-protein",
+    "title": "Protein Oats with Banana",
+    "ingredients": [
+      { "name": "Rolled oats", "quantity": 80, "unit": "g", "category": "Grains" },
+      { "name": "Milk", "quantity": 250, "unit": "ml", "category": "Dairy" },
+      { "name": "Whey protein", "quantity": 30, "unit": "g", "category": "Supplements" },
+      { "name": "Banana", "quantity": 1, "unit": "pcs", "category": "Fruit" }
+    ],
+    "steps": [
+      "Cook oats in milk.",
+      "Stir in protein.",
+      "Top with sliced banana."
+    ],
+    "nutrition": { "calories": 620, "proteinG": 38, "carbsG": 85, "fatG": 15 },
+    "tags": ["breakfast", "high-protein"],
+    "prepMinutes": 10
+  },
+  {
+    "id": "chicken-rice-bowl",
+    "title": "Chicken Rice Bowl",
+    "ingredients": [
+      { "name": "Chicken breast", "quantity": 160, "unit": "g", "category": "Meat" },
+      { "name": "Rice (cooked)", "quantity": 250, "unit": "g", "category": "Grains" },
+      { "name": "Olive oil", "quantity": 10, "unit": "ml", "category": "Oil" },
+      { "name": "Mixed vegetables", "quantity": 150, "unit": "g", "category": "Veg" }
+    ],
+    "steps": [
+      "Cook chicken in oil.",
+      "Serve over rice with vegetables."
+    ],
+    "nutrition": { "calories": 700, "proteinG": 55, "carbsG": 80, "fatG": 18 },
+    "tags": ["lunch", "balanced"],
+    "prepMinutes": 20
+  },
+  {
+    "id": "yogurt-berries-granola",
+    "title": "Greek Yogurt with Berries & Granola",
+    "ingredients": [
+      { "name": "Greek yogurt", "quantity": 200, "unit": "g", "category": "Dairy" },
+      { "name": "Mixed berries", "quantity": 100, "unit": "g", "category": "Fruit" },
+      { "name": "Granola", "quantity": 40, "unit": "g", "category": "Grains" }
+    ],
+    "steps": [
+      "Mix all ingredients in a bowl."
+    ],
+    "nutrition": { "calories": 420, "proteinG": 24, "carbsG": 50, "fatG": 12 },
+    "tags": ["snack", "quick"],
+    "prepMinutes": 5
+  }
+] 
